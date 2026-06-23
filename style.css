@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #dcdcdc;
+  text-align: center;
+  margin: 0;
+}
+
+/* Se você achou feio... relaxa, a urna também não é um iPhone */
+.tela-inicial {
+  margin-top: 80px;
+}
+
+.tela-inicial button {
+  display: block;
+  margin: 10px auto;
+  padding: 15px;
+  width: 260px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+}
+
+/* URNA PRINCIPAL */
+.urna {
+  display: none;
+  width: 360px;
+  margin: 25px auto;
+  background: #fff;
+  border: 3px solid #000;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* TELA DA URNA */
+.tela {
+  height: 140px;
+  background: #eee;
+  margin-bottom: 10px;
+  padding: 10px;
+  transition: all 0.15s ease;
+  border: 1px solid #aaa;
+}
+
+#numero {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+/* INFO DO CANDIDATO */
+.info img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  display: block;
+  margin: auto;
+  border-radius: 4px;
+}
+
+#nome {
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+/* efeito "nervoso da urna" */
+.fade {
+  opacity: 0.3;
+}
+
+/* TECLADO */
+.teclado button {
+  width: 60px;
+  height: 40px;
+  margin: 3px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* botões especiais */
+.btn-branco { background: #fff; }
+.btn-corrige { background: orange; }
+.btn-confirma { background: green; color: white; }
+
+/* RESPONSIVO (sim, funciona no celular, milagre moderno) */
+@media (max-width: 420px) {
+  .urna {
+    width: 95%;
+  }
+}

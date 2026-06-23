@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urna Eletrônica Simulador</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!--
+  Se você tá lendo isso, sim, isso aqui NÃO é a urna oficial do TSE 😭
+  mas é quase… confia no processo kkk
+-->
+
+<!-- TELA INICIAL -->
+<div class="tela-inicial" id="tela-inicial">
+  <h1>🗳️ Escolha o tipo de eleição</h1>
+
+  <button onclick="selecionarModo('presidencial')">
+    🇧🇷 Presidencial (2 dígitos)
+  </button>
+
+  <button onclick="selecionarModo('municipal')">
+    🏙️ Municipal (3 dígitos)
+  </button>
+</div>
+
+<!-- URNA -->
+<div class="urna" id="urna">
+
+  <div class="tela">
+    <div id="numero">---</div>
+
+    <div class="info">
+      <img id="foto" src="" alt="">
+      <div id="nome"></div>
+    </div>
+  </div>
+
+  <!-- teclado porque apertar botão imaginário não funciona ainda 😔 -->
+  <div class="teclado">
+
+    <button onclick="digitar(1)">1</button>
+    <button onclick="digitar(2)">2</button>
+    <button onclick="digitar(3)">3</button>
+    <button onclick="digitar(4)">4</button>
+    <button onclick="digitar(5)">5</button>
+    <button onclick="digitar(6)">6</button>
+    <button onclick="digitar(7)">7</button>
+    <button onclick="digitar(8)">8</button>
+    <button onclick="digitar(9)">9</button>
+    <button onclick="digitar(0)">0</button>
+
+    <button class="btn-branco" onclick="branco()">BRANCO</button>
+    <button class="btn-corrige" onclick="corrigir()">CORRIGE</button>
+    <button class="btn-confirma" onclick="confirmar()">CONFIRMA</button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
